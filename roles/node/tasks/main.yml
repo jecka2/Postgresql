@@ -114,7 +114,7 @@
    community.postgresql.postgresql_user:
       name: barman
       password: "{{ replicator_password }}"
-      role_attr_flags: CREATEDB,CREATEROLE,SUPERUSER
+      varole_attr_flags: CREATEDB,CREATEROLE,SUPERUSER
       state: present
    become: yes
    become_user: postgres
